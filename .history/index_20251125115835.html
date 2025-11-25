@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Me — Shallu Sameera</title>
+  <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand-row">
+      <div class="logo">
+        <div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#a78bfa);display:flex;align-items:center;justify-content:center;color:white;font-weight:700">S</div>
+        <div>
+          <div class="brand">Shallu Sameera — About Me</div>
+          <div style="font-size:0.85rem;color:var(--muted)">Mobile & Web developer • Flutter & React • Lifelong learner</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <section class="hero">
+        <div class="avatar">
+          <img src="dp.png" alt="Profile photo" />
+        </div>
+        <div>
+          <h1>Hi, I'm Shallu Sameera</h1>
+          <p class="lead">I build delightful mobile and web experiences using Flutter, React, Swift, Android, Kotlin and backend services Laravel. I enjoy turning ideas into polished products and improving usability through thoughtful design.</p>
+          <div class="meta">
+            <div class="pill">Based in Brampton, Canada</div>
+            <div class="pill">Open to internships & freelance</div>
+          </div>
+
+          <!-- <div style="margin-top:16px">
+            <a class="btn btn-primary" href="#contact">Contact me</a>
+            <a class="btn btn-ghost" href="#projects">Projects</a>
+          </div> -->
+        </div>
+      </section>
+
+      <div class="grid">
+        <div class="section">
+          <h2>About</h2>
+          <p>I have experience building mobile apps and web apps with a focus on performance, clean UI, and maintainable code. I love learning new technologies and collaborating on teams that value design and user-centred development.</p>
+
+          <h2 style="margin-top:16px">Skills</h2>
+          <div class="skills">
+            <div class="skill"><strong>Flutter</strong><div class="bar" aria-hidden><i style="width:88%"></i></div></div>
+            <div class="skill"><strong>React </strong><div class="bar" aria-hidden><i style="width:80%"></i></div></div>
+            <div class="skill"><strong>Firebase / Firestore</strong><div class="bar" aria-hidden><i style="width:76%"></i></div></div>
+            <div class="skill"><strong>JavaScript / TypeScript</strong><div class="bar" aria-hidden><i style="width:82%"></i></div></div>
+            <div class="skill"><strong>HTML, CSS</strong><div class="bar" aria-hidden><i style="width:82%"></i></div></div>
+            <div class="skill"><strong>Figma</strong><div class="bar" aria-hidden><i style="width:82%"></i></div></div>
+ 
+        </div>
+
+          <h2 style="margin-top:16px">Experience & Education</h2>
+          <ul class="list">
+             <li>Post-grad in Web Development — Humber Polytechnic</li>
+            <li>Post-grad in Mobile App Dev. & Strategy — George Brown College</li>
+            <li>MSc in Information Technology — Panjab University</li>
+            <li>Bachelor`s of Comuter Applications —Panjab University</li>
+            <li>2+ years experience as a Flutter Developer (projects: apps, APIs, Firebase)</li>
+          </ul>
+
+        </div>
+
+        <aside class="section">
+          <h2 id="contact">Contact</h2>
+          <p style="margin:0 0 8px">Email: <a href="mailto:shalluca1009.@gmail.com">shalluca1009.@gmail.com</a></p>
+          <p style="margin:0 0 12px">Location: Toronto, ON</p>
+
+          <h2>Projects</h2>
+          <ul class="list">
+            <li>MyRide901 — Car maintenance  app (Flutter & Firebase)</li>
+            <li>Dilluminati Tour— Ticket booking website using HTML,CSS,JS and Node.JS</li>
+            <li>Food Booking Website — Food Booking Website using Node.JS, EJS</li>
+          </ul>
+
+          <h2 style="margin-top:12px">Links</h2>
+          <p style="margin:0 0 12px"><a href="https://github.com/ShalluCa10">GitHub</a> • <a href="#">LinkedIn</a> • <a href="#">Portfolio</a></p>
+
+        </aside>
+      </div>
+
+      <footer>
+        <small style="color:var(--muted)">Design with Love — shallusameera2025.</small>
+        <div>
+          <a class="btn" onclick="copyEmail()">shalluca1009@gmail.com</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function copyEmail(){
+      navigator.clipboard?.writeText('shalluca1009.@gmail.com').then(()=>alert('Email copied to clipboard'))
+    }
+
+   
+  </script>
+</body>
+</html>

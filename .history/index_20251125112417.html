@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Me — Shallu</title>
+  <style>
+    :root{
+      --bg:#f7f7fb;
+      --card:#ffffff;
+      --accent:#6c63ff;
+      --muted:#6b7280;
+      --radius:16px;
+      --maxw:1000px;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:linear-gradient(180deg,var(--bg),#eef2ff);
+      color:#111827; -webkit-font-smoothing:antialiased;
+      padding:32px; display:flex; justify-content:center;
+    }
+    .wrap{width:100%; max-width:var(--maxw)}
+    header{
+      display:flex; gap:20px; align-items:center; margin-bottom:18px;
+    }
+    .logo{display:flex; align-items:center; gap:12px}
+    .brand{font-weight:700; letter-spacing:0.2px}
+    .card{
+      background:var(--card); border-radius:var(--radius); padding:28px; box-shadow:0 8px 30px rgba(16,24,40,0.06);
+    }
+    .hero{
+      display:grid; grid-template-columns:180px 1fr; gap:24px; align-items:center;
+    }
+    .avatar{
+      width:160px; height:160px; border-radius:18px; overflow:hidden; flex-shrink:0; box-shadow:0 6px 18px rgba(15,23,42,0.08);
+    }
+    .avatar img{width:100%; height:100%; object-fit:cover; display:block}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+    .meta{display:flex; gap:12px; margin-top:12px; flex-wrap:wrap}
+    .pill{background:#f1f3ff;color:var(--accent); padding:6px 10px; border-radius:999px; font-weight:600; font-size:0.9rem}
+
+    /* grid for sections */
+    .grid{display:grid; grid-template-columns: 1fr 320px; gap:20px; margin-top:20px}
+    .section{background:linear-gradient(180deg,var(--glass),rgba(255,255,255,0.8)); padding:18px; border-radius:12px}
+    h2{margin:0 0 12px; font-size:1.05rem}
+    .skills{display:flex; flex-direction:column; gap:10px}
+    .skill{display:flex; justify-content:space-between; align-items:center; gap:12px}
+    .bar{height:10px; background:#eef1ff; border-radius:8px; overflow:hidden; flex:1; margin-left:12px}
+    .bar > i{display:block; height:100%; background:linear-gradient(90deg,var(--accent),#8b5cf6)}
+    ul.list{padding-left:18px; margin:0}
+
+    footer{margin-top:18px; display:flex; justify-content:space-between; align-items:center; gap:12px}
+    .btn{display:inline-block; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:600}
+    .btn-primary{background:var(--accent); color:white}
+    .btn-ghost{border:1px solid #e7e9ff; background:transparent; color:var(--accent)}
+
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      .hero{grid-template-columns:120px 1fr}
+      header{flex-direction:column; align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand-row">
+      <div class="logo">
+        <div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#a78bfa);display:flex;align-items:center;justify-content:center;color:white;font-weight:700">S</div>
+        <div>
+          <div class="brand">Shallu — About Me</div>
+          <div style="font-size:0.85rem;color:var(--muted)">Mobile & Web developer • Flutter & React • Lifelong learner</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <section class="hero">
+        <div class="avatar">
+          <!-- Replace with your photo -->
+          <img src="https://via.placeholder.com/400x400.png?text=Your+Photo" alt="Profile photo" />
+        </div>
+        <div>
+          <h1>Hi, I'm Shallu 👋</h1>
+          <p class="lead">I build delightful mobile and web experiences using Flutter, React/React Native, and modern backend services. I enjoy turning ideas into polished products and improving usability through thoughtful design.</p>
+          <div class="meta">
+            <div class="pill">Based in Toronto, Canada</div>
+            <div class="pill">Open to internships & freelance</div>
+          </div>
+
+          <div style="margin-top:16px">
+            <a class="btn btn-primary" href="#contact">Contact me</a>
+            <a class="btn btn-ghost" href="#projects">Projects</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <div class="section">
+          <h2>About</h2>
+          <p>I have experience building mobile apps and web apps with a focus on performance, clean UI, and maintainable code. I love learning new technologies and collaborating on teams that value design and user-centred development.</p>
+
+          <h2 style="margin-top:16px">Skills</h2>
+          <div class="skills">
+            <div class="skill"><strong>Flutter</strong><div class="bar" aria-hidden><i style="width:88%"></i></div></div>
+            <div class="skill"><strong>React / React Native</strong><div class="bar" aria-hidden><i style="width:80%"></i></div></div>
+            <div class="skill"><strong>Firebase / Firestore</strong><div class="bar" aria-hidden><i style="width:76%"></i></div></div>
+            <div class="skill"><strong>JavaScript / TypeScript</strong><div class="bar" aria-hidden><i style="width:82%"></i></div></div>
+          </div>
+
+          <h2 style="margin-top:16px">Experience & Education</h2>
+          <ul class="list">
+            <li>Post-grad in Mobile App Dev. & Strategy — George Brown College</li>
+            <li>MSc in Information Technology — Panjab University</li>
+            <li>2+ years experience as a Flutter Developer (projects: apps, APIs, Firebase)</li>
+          </ul>
+
+        </div>
+
+        <aside class="section">
+          <h2 id="contact">Contact</h2>
+          <p style="margin:0 0 8px">Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p style="margin:0 0 12px">Location: Toronto, ON</p>
+
+          <h2>Projects</h2>
+          <ul class="list">
+            <li>MyRide901 — ride share app (release & marketing assets)</li>
+            <li>Staylak — bilingual barber & salon booking (Flutter)</li>
+            <li>Exam_[YourName] — city bike locations (API + Favorites)</li>
+          </ul>
+
+          <h2 style="margin-top:12px">Links</h2>
+          <p style="margin:0 0 12px"><a href="#">GitHub</a> • <a href="#">LinkedIn</a> • <a href="#">Portfolio</a></p>
+
+          <h2>Download</h2>
+          <a class="btn btn-primary" href="#">Download CV</a>
+        </aside>
+      </div>
+
+      <footer>
+        <small style="color:var(--muted)">Crafted with care — feel free to edit this page and replace placeholders with your real info.</small>
+        <div>
+          <a class="btn" onclick="copyEmail()">Copy email</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function copyEmail(){
+      navigator.clipboard?.writeText('your.email@example.com').then(()=>alert('Email copied to clipboard'))
+    }
+  </script>
+</body>
+</html>
